@@ -1,8 +1,9 @@
 {
-    "last_updated": "2026-11-28 01:14 AM",
-    "bullish_signals": [],
+    "last_updated": "2026-11-30 09:57 PM",
+    "bullish_signals": [
+        "NSE:ICICIBANK"
+    ],
     "bearish_signals": [
-        "NSE:ICICIBANK",
-        "NSE:KOTAKBANK"
+        "NSE:ADANIPORTS"
     ]
 }
