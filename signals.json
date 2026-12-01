@@ -1,7 +1,9 @@
 {
-    "last_updated": "2026-12-01 05:02 AM",
+    "last_updated": "2026-12-02 04:56 AM",
     "bullish_signals": [
-        "NSE:ICICIBANK"
+        "NSE:TCS",
+        "NSE:INFY",
+        "NSE:HDFCBANK"
     ],
     "bearish_signals": [
         "NSE:ADANIPORTS"
