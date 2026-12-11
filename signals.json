@@ -1,8 +1,11 @@
 {
-    "last_updated": "2026-12-11 08:59 AM",
-    "bullish_signals": [],
-    "bearish_signals": [
+    "last_updated": "2026-12-12 03:12 AM",
+    "bullish_signals": [
         "NSE:HDFCBANK",
-        "NSE:ADANIPORTS"
+        "NSE:ICICIBANK",
+        "NSE:KOTAKBANK"
+    ],
+    "bearish_signals": [
+        "NSE:TATAELXSI"
     ]
 }
