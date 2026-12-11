@@ -1,5 +1,8 @@
 {
-    "last_updated": "2026-12-10 06:29 AM",
+    "last_updated": "2026-12-11 08:59 AM",
     "bullish_signals": [],
-    "bearish_signals": []
+    "bearish_signals": [
+        "NSE:HDFCBANK",
+        "NSE:ADANIPORTS"
+    ]
 }
